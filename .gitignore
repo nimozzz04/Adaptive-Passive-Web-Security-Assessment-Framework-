@@ -1,0 +1,72 @@
+
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+ENV/
+
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+*.key
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+build/
+dist/
+*.egg-info/
+
+*.log
+*.tmp
+temp/
+tmp/
+
+scan_results/
+reports/generated/
+*.sqlite3
+*.db
+
+*.bak
+*.old
+
+# Local recovery snapshots - preserve locally, exclude from Git
+.local_validation_recovery/
+.local_validation_corrections_recovery/
+.nmap_recovery/
+.phase2_recovery/
+
+# Temporary pytest runtime files
+.pytest_runtime_tmp/
+
+# Runtime-generated canary files
+/protected_directory/
+
+# Unused zero-byte root artifacts
+/WHERE
+/users
+# Local Python virtual environment recovery metadata
+/pyvenv_runtime_audit_recovery_20261209_200508.cfg
+
+# Local Python virtual environment recovery metadata
+/pyvenv_runtime_audit_recovery_20261209_200508.cfg
+
+# Local validation runtime state
+/local_validation/server-state.json
+/local_validation/*.log
+/local_validation/__pycache__/
+/local_validation/local-validation-cert.pem
+/local_validation/local-validation-key.pem
